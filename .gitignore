@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment file
+.env
+
+# Output files
+mine_skift.csv
+mine_vakter.ics
+
+# VSCode settings (optional)
+.vscode/
